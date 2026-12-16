@@ -15,9 +15,8 @@
     .end param
     .annotation runtime Lab;
         value = {
-            "User-Agent: KABNKNHFFHDHYD58698347556988AD89GH2020",
-            "Accept-Language: UTF-8",
-            "Connection: close"
+            "User-Agent: MyGhost-Android",
+            "Accept: application/octet-stream"
         }
     .end annotation
 
@@ -53,9 +52,8 @@
     .end param
     .annotation runtime Lab;
         value = {
-            "User-Agent: KABNKNHFFHDHYD58698347556988AD89GH2020",
-            "Accept-Language: UTF-8",
-            "Connection: close"
+            "User-Agent: MyGhost-Android",
+            "Accept: application/octet-stream"
         }
     .end annotation
 
