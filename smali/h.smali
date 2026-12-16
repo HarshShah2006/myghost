@@ -20,7 +20,7 @@
         }
     .end annotation
 
-    .annotation system Ldalvik/annotation/Signature;
+    .annotation runtime Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
@@ -34,10 +34,7 @@
         }
     .end annotation
 
-    .annotation runtime Lj8;
-    .end annotation
-
-    .annotation runtime Ljh;
+    .annotation runtime Lu9;
     .end annotation
 .end method
 
@@ -71,10 +68,7 @@
         }
     .end annotation
 
-    .annotation runtime Lj8;
-    .end annotation
-
-    .annotation runtime Ljh;
+    .annotation runtime Lu9;
     .end annotation
 
     .annotation runtime Lzl;
