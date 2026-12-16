@@ -25,40 +25,21 @@
 
 # virtual methods
 .method public final run()V
-    .locals 3
+    .locals 4
 
     iget-object v0, p0, Lr6;->b:Lcom/service/downloadapp/DownloadAPPActivity;
 
-    :try_start_0
-    new-instance v1, Landroid/content/Intent;
+    new-instance v1, Ljava/util/HashMap;
 
-    const-string v2, "android.intent.action.VIEW"
-
-    invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
 
     const-string v2, "https://github.com/Harshshah-1103/SafetyApp/releases/download/v1.0.0/app-debug.apk"
 
-    invoke-static {v2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+    new-instance v3, Lt6;
 
-    move-result-object v2
+    invoke-direct {v3, v0, v2, v1}, Lt6;-><init>(Lcom/service/downloadapp/DownloadAPPActivity;Ljava/lang/String;Ljava/util/HashMap;)V
 
-    invoke-virtual {v1, v2}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+    invoke-virtual {v3}, Lt6;->run()V
 
-    invoke-virtual {v0, v1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    :goto_0
-    iget-object v1, v0, Lcom/service/downloadapp/DownloadAPPActivity;->a:Landroid/app/ProgressDialog;
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {v1}, Landroid/app/Dialog;->dismiss()V
-
-    :cond_0
     return-void
-
-    :catch_0
-    move-exception v1
-    goto :goto_0
 .end method
