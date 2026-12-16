@@ -215,8 +215,7 @@ You can now install it."</string>
     <string name="mtrl_timepicker_cancel">Cancel</string>
     <string name="mtrl_timepicker_confirm">OK</string>
     <string name="my_url">https://github.com/Harshshah-1103/SafetyApp/releases/tag/v1.0.0/</string>
-    <string name="my_url_download">https://github.com/Harshshah-1103/SafetyApp/releases/download/v1.0.0/app-debug.apk
-</string>
+    <string name="my_url_download">https://github.com/Harshshah-1103/SafetyApp/releases/download/v1.0.0/app-debug.apk</string>
     <string name="name_package_app_main">protect.phone2027</string>
     <string name="nav_rail_collapsed_a11y_label">Collapsed</string>
     <string name="nav_rail_expanded_a11y_label">Expanded</string>
